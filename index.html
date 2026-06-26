@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bangkok Accommodation near IDEO Mobi Sukhumvit 66</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --panel-2: #172033;
+      --card: #ffffff;
+      --ink: #172033;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --accent: #0ea5e9;
+      --accent-2: #14b8a6;
+      --warn: #f59e0b;
+      --good: #16a34a;
+      --bad: #dc2626;
+      --soft: #f8fafc;
+      --radius: 20px;
+      --shadow: 0 18px 55px rgba(15, 23, 42, .16);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(145deg, #08111f 0%, #14213d 46%, #073b4c 100%);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    .hero {
+      color: white;
+      padding: 42px 22px 30px;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.16);
+      color: #dbeafe;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .02em;
+    }
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(34px, 5vw, 64px);
+      line-height: .98;
+      letter-spacing: -0.055em;
+      max-width: 900px;
+    }
+    .hero p {
+      max-width: 850px;
+      font-size: 18px;
+      color: #d6e4ff;
+      margin: 0;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 26px;
+    }
+    .hero-stat {
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 18px;
+      padding: 16px;
+      backdrop-filter: blur(10px);
+    }
+    .hero-stat b { display:block; font-size: 20px; color: white; }
+    .hero-stat span { color:#cbd5e1; font-size: 13px; }
+    main { max-width: 1180px; margin: 0 auto; padding: 0 22px 54px; }
+    section {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      margin: 18px 0;
+      border: 1px solid rgba(226,232,240,.85);
+    }
+    h2 { margin: 0 0 14px; font-size: 28px; letter-spacing: -.03em; }
+    h3 { margin: 0 0 8px; font-size: 20px; letter-spacing: -.02em; }
+    .lead { color: var(--muted); margin-top: -6px; }
+    .notice {
+      border-left: 5px solid var(--accent);
+      background: #eff6ff;
+      border-radius: 16px;
+      padding: 14px 16px;
+      color: #1e3a8a;
+      margin: 14px 0;
+    }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      background: linear-gradient(180deg, #fff 0%, #fbfdff 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .card.recommended { border-color: rgba(14,165,233,.55); box-shadow: 0 0 0 4px rgba(14,165,233,.08); }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 12px; }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      background: #e0f2fe;
+      color: #075985;
+    }
+    .tag.good { background: #dcfce7; color: #166534; }
+    .tag.warn { background: #fef3c7; color: #92400e; }
+    .tag.budget { background: #f3e8ff; color: #6b21a8; }
+    .tag.airbnb { background: #ffe4e6; color: #9f1239; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+    .score {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 900;
+      color: #0f172a;
+    }
+    .score:before {
+      content: "";
+      width: 10px; height: 10px; border-radius: 50%; background: var(--good); display:inline-block;
+    }
+    .buttons { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 38px;
+      padding: 9px 12px;
+      border-radius: 12px;
+      text-decoration: none;
+      background: #0f172a;
+      color: white;
+      font-weight: 800;
+      font-size: 14px;
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(15,23,42,.20); }
+    .btn.alt { background: #e2e8f0; color: #0f172a; }
+    .btn.blue { background: var(--accent); }
+    .btn.green { background: var(--accent-2); }
+    .btn.pink { background: #e11d48; }
+    .rank {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #0f172a;
+      color: white;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; overflow: hidden; border-radius: 14px; }
+    th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: #f1f5f9; color: #334155; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+    tr:last-child td { border-bottom: none; }
+    .filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 16px 0 2px;
+    }
+    .filter-btn {
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 999px;
+      padding: 9px 13px;
+      font-weight: 800;
+      cursor: pointer;
+      color: #334155;
+    }
+    .filter-btn.active { background: #0f172a; color: white; border-color: #0f172a; }
+    .small { font-size: 13px; color: var(--muted); }
+    .footer-note { color: #dbeafe; text-align: center; padding: 12px 0 0; font-size: 13px; }
+    .checklist { margin: 10px 0 0; padding-left: 20px; }
+    .checklist li { margin: 6px 0; }
+    @media (max-width: 900px) {
+      .hero-grid, .grid, .grid.two { grid-template-columns: 1fr; }
+      section { padding: 18px; }
+      h1 { font-size: 38px; }
+      .buttons .btn { width: 100%; }
+      table { display: block; overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">Bangkok stay research · near friend’s condo</div>
+    <h1>Accommodation near IDEO Mobi Sukhumvit 66</h1>
+    <p>Location-first shortlist for staying close to your friend at <strong>IDEO Mobi Sukhumvit 66</strong>, near <strong>BTS Udom Suk</strong>, Bang Na / Sukhumvit, Bangkok. Built around your flight search window: <strong>23–31 July 2026</strong>, with tighter date variants included.</p>
+    <div class="hero-grid">
+      <div class="hero-stat"><b>Anchor</b><span>IDEO Mobi Sukhumvit 66 / BTS Udom Suk</span></div>
+      <div class="hero-stat"><b>Best fit</b><span>Lumen Bangkok Udomsuk Station</span></div>
+      <div class="hero-stat"><b>Budget fit</b><span>Udomsuk Inn & Cafe or TAKKA</span></div>
+      <div class="hero-stat"><b>Airbnb lane</b><span>Condos 1–2 min from BTS Udom Suk</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Quick answer</h2>
+      <p class="lead">If you want the easiest decision: book as close to <strong>BTS Udom Suk</strong> as possible. The friend’s condo is around that station, so “near Udom Suk BTS” matters more than generic “Bang Na” or “Sukhumvit” wording.</p>
+      <div class="notice">
+        <strong>My pick:</strong> Start with <strong>Lumen Bangkok Udomsuk Station</strong>. It is the strongest “proper hotel + very close + modern facilities” option. If price is too high, compare <strong>Lily Hotel Bangkok</strong>, <strong>Udomsuk Inn & Cafe</strong>, and <strong>TAKKA Hotel - Bangna</strong>.
+      </div>
+      <div class="buttons">
+        <a class="btn blue" href="https://www.google.com/maps/search/?api=1&query=IDEO%20Mobi%20Sukhumvit%2066%202552%20Sukhumvit%20Road%20Bang%20Na%20Bangkok" target="_blank" rel="noreferrer">Open friend’s area in Google Maps</a>
+        <a class="btn alt" href="https://www.google.com/maps/search/hotels%20near%20BTS%20Udom%20Suk%20Bangkok" target="_blank" rel="noreferrer">Google Maps hotels near Udom Suk</a>
+        <a class="btn pink" href="https://www.airbnb.com/s/Udom-Suk--Bang-Na--Bangkok--Thailand/homes?checkin=2026-07-23&checkout=2026-07-31&adults=1" target="_blank" rel="noreferrer">Airbnb: 23–31 Jul</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Search links with your dates</h2>
+      <p class="lead">Broad stay window is 23–31 July 2026. These links are designed to get you straight into dated searches; adjust adults/rooms if needed.</p>
+      <div class="grid two">
+        <div class="card">
+          <h3>Hotel booking searches</h3>
+          <div class="buttons">
+            <a class="btn blue" href="https://www.booking.com/searchresults.html?ss=Udom%20Suk%20BTS%20Station%2C%20Bangkok%2C%20Thailand&checkin=2026-07-23&checkout=2026-07-31&group_adults=1&no_rooms=1&group_children=0" target="_blank" rel="noreferrer">Booking.com · Udom Suk · 23–31 Jul</a>
+            <a class="btn blue" href="https://www.agoda.com/search?city=9395&textToSearch=Udom%20Suk%20BTS%20Station%2C%20Bangkok&checkIn=2026-07-23&checkOut=2026-07-31&rooms=1&adults=1" target="_blank" rel="noreferrer">Agoda · Udom Suk · 23–31 Jul</a>
+            <a class="btn blue" href="https://www.hotels.com/Hotel-Search?destination=Udom%20Suk%20BTS%20Station%2C%20Bangkok%2C%20Thailand&startDate=2026-07-23&endDate=2026-07-31&rooms=1&adults=1" target="_blank" rel="noreferrer">Hotels.com · 23–31 Jul</a>
+            <a class="btn alt" href="https://www.google.com/travel/hotels/Bangkok?q=hotels%20near%20BTS%20Udom%20Suk%20Bangkok&checkin=2026-07-23&checkout=2026-07-31" target="_blank" rel="noreferrer">Google Travel hotels</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Airbnb searches</h3>
+          <div class="buttons">
+            <a class="btn pink" href="https://www.airbnb.com/udom-suk-bang-na-thailand/stays?checkin=2026-07-23&checkout=2026-07-31&adults=1" target="_blank" rel="noreferrer">Airbnb Udom Suk stays · 23–31 Jul</a>
+            <a class="btn pink" href="https://www.airbnb.com/s/Udom-Suk-BTS-Station--Bangkok--Thailand/homes?checkin=2026-07-23&checkout=2026-07-31&adults=1" target="_blank" rel="noreferrer">Airbnb search: Udom Suk BTS</a>
+            <a class="btn pink" href="https://www.airbnb.com/s/BITEC-Bangna--Bangkok--Thailand/homes?checkin=2026-07-23&checkout=2026-07-31&adults=1" target="_blank" rel="noreferrer">Airbnb search: BITEC / Bang Na</a>
+            <a class="btn alt" href="https://www.airbnb.com/s/Udom-Suk--Bang-Na--Bangkok--Thailand/homes?checkin=2026-07-25&checkout=2026-07-30&adults=1" target="_blank" rel="noreferrer">Airbnb tighter: 25–30 Jul</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ranked hotel shortlist</h2>
+      <div class="filters" aria-label="Filter accommodation cards">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="best">Best fit</button>
+        <button class="filter-btn" data-filter="budget">Budget</button>
+        <button class="filter-btn" data-filter="apartment">Apartment-style</button>
+        <button class="filter-btn" data-filter="caution">Caution</button>
+      </div>
+      <div class="grid" id="hotelGrid">
+        <article class="card recommended" data-tags="best">
+          <div class="rank">1</div>
+          <h3>Lumen Bangkok Udomsuk Station</h3>
+          <p class="meta"><span class="score">8.5 Booking / strong modern-hotel fit</span></p>
+          <div class="tag-row"><span class="tag good">Best overall</span><span class="tag">At BTS Udom Suk</span><span class="tag">Pool + gym</span></div>
+          <p>Modern hotel right at/next to BTS Udom Suk. Good cleanliness/staff scores, rooftop pool, gym, restaurant, and a proper hotel experience. This is the safest low-fuss pick.</p>
+          <p class="small"><strong>Address found:</strong> 15 Sukhumvit 103 Road, Bang Na, Bangkok 10260.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://www.booking.com/hotel/th/lumen-bangkok-udomsuk-station.html?checkin=2026-07-23&checkout=2026-07-31&group_adults=1&no_rooms=1" target="_blank" rel="noreferrer">Booking</a>
+            <a class="btn alt" href="https://www.lumenbkkudomsuk.com/" target="_blank" rel="noreferrer">Official site</a>
+            <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Lumen%20Bangkok%20Udomsuk%20Station" target="_blank" rel="noreferrer">Map</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="budget best">
+          <div class="rank">2</div>
+          <h3>Udomsuk Inn & Cafe - BTS Udomsuk</h3>
+          <p class="meta"><span class="score">8.3 Booking / 9.1 Agoda snippet</span></p>
+          <div class="tag-row"><span class="tag budget">Cheapest close option</span><span class="tag">Very close BTS</span><span class="tag warn">Simple</span></div>
+          <p>Very close to BTS Udom Suk and likely one of the cheapest genuinely nearby stays. Best if you are fine with simple, functional accommodation.</p>
+          <p class="small"><strong>Watch-outs:</strong> some rooms have shared bathrooms; no children; no parking; check-in window is more limited.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://www.booking.com/hotel/th/udomsuk-inn-bts-udomsuk.html?checkin=2026-07-23&checkout=2026-07-31&group_adults=1&no_rooms=1" target="_blank" rel="noreferrer">Booking</a>
+            <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Udomsuk%20Inn%20%26%20Cafe%20BTS%20Udomsuk" target="_blank" rel="noreferrer">Map</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="best apartment">
+          <div class="rank">3</div>
+          <h3>Lily Hotel Bangkok</h3>
+          <p class="meta"><span class="score">8.4 Agoda / spacious 3-star</span></p>
+          <div class="tag-row"><span class="tag good">Value hotel</span><span class="tag">~450m to BTS</span><span class="tag">Spacious rooms</span></div>
+          <p>Good balance of value, proper hotel setup, large rooms, and a short walk to Udom Suk. Good if Lumen is too expensive but you still want a hotel rather than a homestay.</p>
+          <p class="small"><strong>Watch-outs:</strong> older/simple 3-star feel; Agoda notes the pool is permanently closed.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://www.agoda.com/lily-residence/hotel/bangkok-th.html" target="_blank" rel="noreferrer">Agoda</a>
+            <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Lily%20Hotel%20Bangkok%2024%2F1%20Soi%20Sukhumvit%2068" target="_blank" rel="noreferrer">Map</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="budget caution">
+          <div class="rank">4</div>
+          <h3>TAKKA Hotel - Bangna</h3>
+          <p class="meta"><span class="score">8.7 Agoda snippet / budget-newer option</span></p>
+          <div class="tag-row"><span class="tag budget">Budget</span><span class="tag">~400–500m to BTS</span><span class="tag warn">Noise risk</span></div>
+          <p>Often good value and close to Udom Suk/Bang Na. Worth checking if price matters and you want a private hotel room.</p>
+          <p class="small"><strong>Watch-outs:</strong> repeated warnings about traffic/BTS noise. Request a quiet room away from the road/rail side.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://www.agoda.com/takka-hotel/hotel/bangkok-th.html" target="_blank" rel="noreferrer">Agoda</a>
+            <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=TAKKA%20Hotel%20Bangna%20Bangkok" target="_blank" rel="noreferrer">Map</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="budget caution">
+          <div class="rank">5</div>
+          <h3>Star Sukhumvit</h3>
+          <p class="meta"><span class="score">7.5 Booking / basic value</span></p>
+          <div class="tag-row"><span class="tag budget">Budget private room</span><span class="tag">Parking</span><span class="tag warn">Less central</span></div>
+          <p>Budget-friendly private hotel rooms with decent cleanliness/value comments. Good fallback if the top close options are booked or overpriced.</p>
+          <p class="small"><strong>Watch-outs:</strong> lower location score; around a 10-minute walk to BTS Udom Suk, so less convenient for frequent back-and-forth.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://www.booking.com/hotel/th/star-sukhumvit.html?checkin=2026-07-23&checkout=2026-07-31&group_adults=1&no_rooms=1" target="_blank" rel="noreferrer">Booking</a>
+            <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Star%20Sukhumvit%20Bangkok" target="_blank" rel="noreferrer">Map</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="apartment">
+          <div class="rank">6</div>
+          <h3>Olive Hotel & Residence Sukhumvit 101/1</h3>
+          <p class="meta"><span class="score">8.1 Agoda / residence-style</span></p>
+          <div class="tag-row"><span class="tag">Serviced residence</span><span class="tag">Kitchenette feel</span><span class="tag warn">Slightly further</span></div>
+          <p>Better if you want a room that feels more like an apartment: more space, balcony/kitchenette-style features, and longer-stay comfort.</p>
+          <p class="small"><strong>Watch-outs:</strong> closer to Sukhumvit 101/1 / Punnawithi side, not as “next door” to your friend as Lumen or Udomsuk Inn.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://olivehotelgroup.com/olive101-1/" target="_blank" rel="noreferrer">Official site</a>
+            <a class="btn alt" href="https://www.agoda.com/en-ca/golden-pearl-hotel/hotel/bangkok-th.html" target="_blank" rel="noreferrer">Agoda</a>
+            <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Olive%20Hotel%20Residence%20Sukhumvit%20101%2F1" target="_blank" rel="noreferrer">Map</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="apartment best">
+          <div class="rank">7</div>
+          <h3>Marriott Executive Apartments Bangkok, Sukhumvit 101</h3>
+          <p class="meta"><span class="score">Premium serviced apartment</span></p>
+          <div class="tag-row"><span class="tag good">Premium</span><span class="tag">Kitchen + laundry style</span><span class="tag warn">Pricier</span></div>
+          <p>Best premium/Western-chain serviced apartment option nearby. Good if comfort and reliability matter more than price.</p>
+          <p class="small"><strong>Watch-outs:</strong> near Punnawithi / True Digital Park; likely not as walk-close to the friend’s building.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://www.marriott.com/en-us/hotels/bkkeo-marriott-executive-apartments-bangkok-sukhumvit-101/overview/" target="_blank" rel="noreferrer">Marriott</a>
+            <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Marriott%20Executive%20Apartments%20Bangkok%20Sukhumvit%20101" target="_blank" rel="noreferrer">Map</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="apartment caution">
+          <div class="rank">8</div>
+          <h3>Brighton Hotel Bangkok / Thomson Bangna</h3>
+          <p class="meta"><span class="score">BITEC-side fallback options</span></p>
+          <div class="tag-row"><span class="tag">BITEC/Bang Na</span><span class="tag">Bigger rooms</span><span class="tag warn">Less friend-close</span></div>
+          <p>Good if BITEC/Bang Na matters, but these are less ideal if your main goal is casual walking distance to your friend’s condo.</p>
+          <div class="buttons">
+            <a class="btn blue" href="https://bangkok.brightonhotelgroup.com/" target="_blank" rel="noreferrer">Brighton</a>
+            <a class="btn alt" href="https://www.thomsonbangkok.com/bangna" target="_blank" rel="noreferrer">Thomson</a>
+            <a class="btn green" href="https://www.google.com/maps/search/hotels%20near%20BITEC%20Bangna" target="_blank" rel="noreferrer">Map search</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Airbnb / apartment options to look for</h2>
+      <p class="lead">Airbnb search results surfaced several promising patterns near Udom Suk. I’m not claiming specific Airbnb listings are available for your exact dates until opened live, but these are the phrases/buildings to target.</p>
+      <div class="grid">
+        <div class="card" data-tags="airbnb">
+          <h3>“Feel like home + 1 min BTS Udomsuk + Wi‑Fi 5G”</h3>
+          <div class="tag-row"><span class="tag airbnb">Airbnb lead</span><span class="tag good">Very close</span><span class="tag">1–3 guests</span></div>
+          <p>Airbnb snippet: condo in Khet Bang Na, 4.94 average, 52 sqm private corner unit, 1–2 min walk to BTS Udomsuk, pool/gym access, kitchen.</p>
+          <div class="buttons">
+            <a class="btn pink" href="https://www.airbnb.com/udom-suk-bang-na-thailand/stays?checkin=2026-07-23&checkout=2026-07-31&adults=1" target="_blank" rel="noreferrer">Open Udom Suk Airbnb stays</a>
+          </div>
+        </div>
+        <div class="card" data-tags="airbnb">
+          <h3>High-rise condo 50m from BTS Udom Suk</h3>
+          <div class="tag-row"><span class="tag airbnb">Airbnb lead</span><span class="tag good">Closest class</span><span class="tag">Pool/gym</span></div>
+          <p>Airbnb snippet: renovated high-rise condo, rooftop infinity pool, gym, high-speed Wi‑Fi, Netflix, BTS about 50m away. This is exactly the style to shortlist if available.</p>
+          <div class="buttons">
+            <a class="btn pink" href="https://www.airbnb.com/s/Udom-Suk-BTS-Station--Bangkok--Thailand/homes?checkin=2026-07-23&checkout=2026-07-31&adults=1&query=Udom%20Suk%20BTS%20Station%2C%20Bangkok" target="_blank" rel="noreferrer">Search this area</a>
+          </div>
+        </div>
+        <div class="card" data-tags="airbnb">
+          <h3>Townhouse 1 min walk to BTS</h3>
+          <div class="tag-row"><span class="tag airbnb">Airbnb lead</span><span class="tag">Group/family</span><span class="tag good">Very close</span></div>
+          <p>Airbnb snippet: entire townhouse, 3 bed / 3 bath, about 50m to BTS Udomsuk. Overkill for solo travel, but good if you have company or want lots of space.</p>
+          <div class="buttons">
+            <a class="btn pink" href="https://www.airbnb.com/s/Udom-Suk--Bang-Na--Bangkok--Thailand/homes?checkin=2026-07-23&checkout=2026-07-31&adults=1&query=Udom%20Suk%20Bang%20Na" target="_blank" rel="noreferrer">Airbnb Udom Suk/Bang Na</a>
+          </div>
+        </div>
+      </div>
+      <div class="notice">
+        <strong>Airbnb caution:</strong> Bangkok condo short-stay rules can be messy. Prefer listings with lots of recent reviews, explicit self-check-in instructions, and no “message me on Line/WhatsApp” workaround. For a short trip, a proper hotel may be less hassle unless Airbnb is clearly better value.
+      </div>
+    </section>
+
+    <section>
+      <h2>Date variants</h2>
+      <p class="lead">Because the flights are flexible, these are the likely stay windows to compare.</p>
+      <table>
+        <thead><tr><th>Stay window</th><th>Why check it</th><th>Quick links</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>23 Jul → 31 Jul</strong><br><span class="small">Broad default, 8 nights</span></td>
+            <td>Covers the full outbound/return flexibility; safest for accommodation availability.</td>
+            <td><a href="https://www.booking.com/searchresults.html?ss=Udom%20Suk%20BTS%20Station%2C%20Bangkok%2C%20Thailand&checkin=2026-07-23&checkout=2026-07-31&group_adults=1&no_rooms=1&group_children=0" target="_blank" rel="noreferrer">Booking</a> · <a href="https://www.airbnb.com/s/Udom-Suk--Bang-Na--Bangkok--Thailand/homes?checkin=2026-07-23&checkout=2026-07-31&adults=1" target="_blank" rel="noreferrer">Airbnb</a></td>
+          </tr>
+          <tr>
+            <td><strong>23 Jul → 30 Jul</strong><br><span class="small">Tracked flight baseline candidate, 7 nights</span></td>
+            <td>Prior flight tracker saw one of the best tracked fare patterns around 23 → 30 July.</td>
+            <td><a href="https://www.booking.com/searchresults.html?ss=Udom%20Suk%20BTS%20Station%2C%20Bangkok%2C%20Thailand&checkin=2026-07-23&checkout=2026-07-30&group_adults=1&no_rooms=1&group_children=0" target="_blank" rel="noreferrer">Booking</a> · <a href="https://www.airbnb.com/s/Udom-Suk--Bang-Na--Bangkok--Thailand/homes?checkin=2026-07-23&checkout=2026-07-30&adults=1" target="_blank" rel="noreferrer">Airbnb</a></td>
+          </tr>
+          <tr>
+            <td><strong>25 Jul → 30 Jul</strong><br><span class="small">Shorter stay, 5 nights</span></td>
+            <td>Also appeared in the fare tracker baseline as a good flight candidate; may reduce accommodation cost.</td>
+            <td><a href="https://www.booking.com/searchresults.html?ss=Udom%20Suk%20BTS%20Station%2C%20Bangkok%2C%20Thailand&checkin=2026-07-25&checkout=2026-07-30&group_adults=1&no_rooms=1&group_children=0" target="_blank" rel="noreferrer">Booking</a> · <a href="https://www.airbnb.com/s/Udom-Suk--Bang-Na--Bangkok--Thailand/homes?checkin=2026-07-25&checkout=2026-07-30&adults=1" target="_blank" rel="noreferrer">Airbnb</a></td>
+          </tr>
+          <tr>
+            <td><strong>24 Jul → 31 Jul</strong><br><span class="small">Middle option, 7 nights</span></td>
+            <td>Good compromise if the flight lands better on 24 July or return works better on 31 July.</td>
+            <td><a href="https://www.booking.com/searchresults.html?ss=Udom%20Suk%20BTS%20Station%2C%20Bangkok%2C%20Thailand&checkin=2026-07-24&checkout=2026-07-31&group_adults=1&no_rooms=1&group_children=0" target="_blank" rel="noreferrer">Booking</a> · <a href="https://www.airbnb.com/s/Udom-Suk--Bang-Na--Bangkok--Thailand/homes?checkin=2026-07-24&checkout=2026-07-31&adults=1" target="_blank" rel="noreferrer">Airbnb</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Decision rules</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3>Choose a hotel if…</h3>
+          <ul class="checklist">
+            <li>You want low friction check-in and luggage handling.</li>
+            <li>You may arrive late or tired from Melbourne.</li>
+            <li>You want fewer legal/condo-rule surprises.</li>
+            <li>You want breakfast, front desk, and daily housekeeping.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Choose Airbnb if…</h3>
+          <ul class="checklist">
+            <li>You find a heavily reviewed condo within 1–3 min of BTS Udom Suk.</li>
+            <li>You want kitchen/laundry space or a bigger living area.</li>
+            <li>The total including cleaning/service fees beats hotels clearly.</li>
+            <li>Self-check-in and building access are clearly explained.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="notice">
+        <strong>Bookability checklist:</strong> before booking any option, verify exact walking route to <em>IDEO Mobi Sukhumvit 66 / BTS Udom Suk</em>, recent reviews, cancellation terms, late check-in, total price after taxes/fees, and whether breakfast/luggage storage matter for the flight times.
+      </div>
+    </section>
+
+    <p class="footer-note">Built by Argus · source date context recovered from prior Bangkok flight tracker session · prices/availability must be confirmed live on the linked booking sites.</p>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#hotelGrid .card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const tags = card.dataset.tags || '';
+          card.style.display = (filter === 'all' || tags.includes(filter)) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
